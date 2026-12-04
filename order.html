@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Учебная форма заказа кофейных зёрен.">
+  <link rel="icon" href="images/image1.jpeg" type="image/jpeg">
+  <link rel="stylesheet" href="style.css">
+  <title>Заказ кофе — От зёрен до чашки</title>
+  <script src="js/order.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="site-header">
+    <div class="shell header-layout">
+      <a class="brand" href="index.html">От зёрен до чашки</a>
+      <nav class="site-nav" aria-label="Основное меню">
+          <a href="index.html">Главная</a>
+          <a href="history.html">История</a>
+          <a href="sorts.html">Каталог</a>
+          <a href="brewing.html">Заваривание</a>
+          <a href="contacts.html">О студенте</a>
+          <a href="order.html" aria-current="page">Заказ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell" id="main">
+<div class="page-intro">
+  <h1>Заказ кофе</h1>
+  <nav class="section-nav" aria-label="На странице">
+    <a href="#order">К форме</a>
+    <a href="#about-order">Как работает заказ</a>
+    <a href="#top">К началу</a>
+  </nav>
+</div>
+
+<div class="order-layout">
+  <section class="form-panel" id="order" aria-labelledby="order-title">
+    <h2 id="order-title">Оформить заказ</h2>
+    <form class="order-form" action="https://httpbingo.org/get" method="get"
+          target="_blank" rel="noreferrer">
+      <div class="field">
+        <label for="coffee-type">Кофе</label>
+        <input id="coffee-type" name="coffee_type" type="text"
+               value="Арабика из Бразилии" maxlength="100" required>
+      </div>
+
+      <div class="field">
+        <label for="quantity">Количество пачек</label>
+        <input id="quantity" name="quantity" type="number"
+               value="1" min="1" max="25" step="1" required>
+      </div>
+
+      <fieldset>
+        <legend>Помол</legend>
+        <label class="choice"><input name="grind" type="radio" value="beans" checked required> В зёрнах</label>
+        <label class="choice"><input name="grind" type="radio" value="ground"> Молотый</label>
+      </fieldset>
+
+      <label class="choice"><input name="gift_pack" type="checkbox" value="yes"> Подарочная упаковка</label>
+      <button class="button" type="submit">Отправить учебный заказ</button>
+    </form>
+  </section>
+
+  <aside class="order-note" id="about-order" aria-labelledby="about-order-title">
+    <h2 id="about-order-title">Как работает заказ</h2>
+    <p>Учебная заявка отправляется на тестовый сервер. В новой вкладке он покажет полученные данные в разделе <code>args</code>.</p>
+    <a href="sorts.html#catalog">Вернуться к каталогу</a>
+  </aside>
+</div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-layout">
+      <span>От зёрен до чашки</span>
+      <a href="#top">К началу страницы</a>
+    </div>
+  </footer>
+</body>
+</html>

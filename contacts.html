@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Студент, образовательная программа, её руководитель и менеджер.">
+  <link rel="icon" href="images/image1.jpeg" type="image/jpeg">
+  <link rel="stylesheet" href="style.css">
+  <title>О студенте — От зёрен до чашки</title>
+  <script src="js/program.js" type="module"></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="site-header">
+    <div class="shell header-layout">
+      <a class="brand" href="index.html">От зёрен до чашки</a>
+      <nav class="site-nav" aria-label="Основное меню">
+          <a href="index.html">Главная</a>
+          <a href="history.html">История</a>
+          <a href="sorts.html">Каталог</a>
+          <a href="brewing.html">Заваривание</a>
+          <a href="contacts.html" aria-current="page">О студенте</a>
+          <a href="order.html">Заказ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell" id="main">
+<div class="page-intro">
+  <h1>О студенте и программе</h1>
+  <nav class="section-nav" aria-label="На странице">
+    <a href="#program">Программа</a>
+    <a href="#student">Студент</a>
+    <a href="#director">Руководитель</a>
+    <a href="#manager">Менеджер</a>
+    <a href="#top">К началу</a>
+  </nav>
+</div>
+
+<p id="profile-status" class="notice" role="status">Загружаем сведения…</p>
+<noscript><p>Для загрузки сведений нужен JavaScript.</p></noscript>
+
+<section class="page-section" id="program" aria-labelledby="program-title">
+  <h2 id="program-title">Образовательная программа</h2>
+  <div class="program-card" id="program-content"></div>
+</section>
+
+<div class="profile-grid">
+  <section class="profile-card" id="student" aria-labelledby="student-title">
+    <h2 id="student-title">Студент</h2>
+    <div data-profile></div>
+  </section>
+  <section class="profile-card" id="director" aria-labelledby="director-title">
+    <h2 id="director-title">Руководитель программы</h2>
+    <div data-profile></div>
+  </section>
+  <section class="profile-card" id="manager" aria-labelledby="manager-title">
+    <h2 id="manager-title">Менеджер программы</h2>
+    <div data-profile></div>
+  </section>
+</div>
+
+<template id="person-card">
+  <article>
+    <div class="portrait" data-portrait></div>
+    <h3 data-full-name></h3>
+    <p data-email></p>
+    <ul class="profile-links" data-links></ul>
+  </article>
+</template>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-layout">
+      <span>От зёрен до чашки</span>
+      <a href="#top">К началу страницы</a>
+    </div>
+  </footer>
+</body>
+</html>

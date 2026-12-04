@@ -1,0 +1,26 @@
+{
+  "program": {
+    "name": null,
+    "description": null,
+    "url": null
+  },
+  "student": {
+    "fullName": "Хребтов Тимофей Алексеевич",
+    "photo": null,
+    "email": null,
+    "work1Url": "https://github.com/timon158/site",
+    "work2Url": "index.html"
+  },
+  "director": {
+    "fullName": null,
+    "photo": null,
+    "email": null,
+    "profileUrl": null
+  },
+  "manager": {
+    "fullName": null,
+    "photo": null,
+    "email": null,
+    "profileUrl": null
+  }
+}

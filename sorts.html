@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Сравнение арабики и робусты и каталог кофейных зёрен.">
+  <link rel="icon" href="images/image1.jpeg" type="image/jpeg">
+  <link rel="stylesheet" href="style.css">
+  <title>Каталог кофе — От зёрен до чашки</title>
+  <script src="js/catalog.js" type="module"></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="site-header">
+    <div class="shell header-layout">
+      <a class="brand" href="index.html">От зёрен до чашки</a>
+      <nav class="site-nav" aria-label="Основное меню">
+          <a href="index.html">Главная</a>
+          <a href="history.html">История</a>
+          <a href="sorts.html" aria-current="page">Каталог</a>
+          <a href="brewing.html">Заваривание</a>
+          <a href="contacts.html">О студенте</a>
+          <a href="order.html">Заказ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell" id="main">
+<div class="page-intro">
+  <h1>Каталог кофе</h1>
+  <nav class="section-nav" aria-label="На странице">
+    <a href="#types">Виды кофе</a>
+    <a href="#catalog">Каталог зёрен</a>
+    <a href="#top">К началу</a>
+  </nav>
+</div>
+
+<section class="page-section" id="types" aria-labelledby="types-title">
+  <h2 id="types-title">Арабика и робуста</h2>
+  <div class="type-grid">
+    <article class="type-card">
+      <img src="images/image2.png" width="818" height="1128" alt="Зерно арабики">
+      <div>
+        <h3>Арабика</h3>
+        <p>Часто отличается мягким вкусом, заметной кислинкой и цветочными или фруктовыми нотами.</p>
+      </div>
+    </article>
+    <article class="type-card">
+      <img src="images/image3.png" width="954" height="1118" alt="Зерно робусты">
+      <div>
+        <h3>Робуста</h3>
+        <p>Обычно более горькая и содержит больше кофеина. Часто встречается в смесях для эспрессо.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="page-section" id="catalog" aria-labelledby="catalog-title">
+  <h2 id="catalog-title">Каталог зёрен</h2>
+  <p class="reading">Учебная подборка. Профили вкуса иллюстрируют различия между позициями.</p>
+  <p id="catalog-status" class="notice" role="status">Загружаем каталог…</p>
+  <noscript><p>Для загрузки каталога нужен JavaScript.</p></noscript>
+  <div class="catalog-grid" id="coffee-grid"></div>
+</section>
+
+<template id="coffee-card">
+  <article class="coffee-card">
+    <div class="coffee-meta" data-origin></div>
+    <h3 data-name></h3>
+    <p data-taste></p>
+    <p class="coffee-method" data-method></p>
+    <a class="coffee-link" data-order href="order.html">Выбрать для заказа</a>
+  </article>
+</template>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-layout">
+      <span>От зёрен до чашки</span>
+      <a href="#top">К началу страницы</a>
+    </div>
+  </footer>
+</body>
+</html>
