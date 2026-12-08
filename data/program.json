@@ -1,13 +1,13 @@
 {
   "program": {
-    "name": null,
+    "name": "Прикладная математика",
     "description": null,
-    "url": null
+    "url": "https://www.hse.ru/ba/am/"
   },
   "student": {
     "fullName": "Хребтов Тимофей Алексеевич",
     "photo": null,
-    "email": null,
+    "email": "tialkhrebtov@edu.hse.ru",
     "work1Url": "https://github.com/timon158/site",
     "work2Url": "index.html"
   },
