@@ -1,4 +1,5 @@
 export async function readData(fileName) {
+    
     const url = new URL(`../data/${fileName}`, import.meta.url);
     const response = await fetch(url);
 

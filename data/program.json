@@ -1,26 +1,26 @@
 {
   "program": {
     "name": "Прикладная математика",
-    "description": null,
+    "description": "Программа направлена на подготовку специалистов, способных решать широкий спектр задач в различных отраслях реального сектора экономики, включая Финтех и ИТ-компании, научно-инженерные подразделения госкорпораций, консалтинговые и аналитические центры, опираясь на самые современные достижения в области математики, физики, информационных технологий и технологий искусственного интеллекта.",
     "url": "https://www.hse.ru/ba/am/"
   },
   "student": {
     "fullName": "Хребтов Тимофей Алексеевич",
-    "photo": null,
+    "photo": "../images/student.jpg",
     "email": "tialkhrebtov@edu.hse.ru",
     "work1Url": "https://github.com/timon158/site",
     "work2Url": "index.html"
   },
   "director": {
-    "fullName": null,
-    "photo": null,
+    "fullName": "Гайдуков Роман Константинович",
+    "photo": "../images/director.jpg",
     "email": null,
-    "profileUrl": null
+    "profileUrl": "https://www.hse.ru/staff/rgaydukov/"
   },
   "manager": {
-    "fullName": null,
-    "photo": null,
+    "fullName": "Голованова Анна Валерьевна",
+    "photo": "../images/manager.jpg",
     "email": null,
-    "profileUrl": null
+    "profileUrl": "https://www.hse.ru/org/persons/1103543998"
   }
 }

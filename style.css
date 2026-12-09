@@ -127,10 +127,10 @@ h3 {
 
 .site-nav,
 .section-nav {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 0.35rem 0.65rem;
+    display: flex; /* включает флексбокс */
+    flex-wrap: wrap; /* разрешает перенос элементов на след строку */
+    align-items: center; /* выравнивает элементы */
+    gap: 0.35rem 0.65rem; /* задает расстояние между элементами */
 }
 
 .site-nav a,
@@ -252,9 +252,9 @@ main {
 .profile-grid,
 .brewing-layout,
 .order-layout {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    gap: 1rem;
+    display: grid; /* превращает элемент в сеточный контейнер */
+    grid-template-columns: minmax(0, 1fr); /* определеят количество колонок и их размеры */
+    gap: 1rem; /* устанавливает расстояние между элементами сетки */
 }
 
 .section-card,
@@ -465,7 +465,8 @@ fieldset {
     border-top: 1px solid var(--line);
 }
 
-@media (min-width: 38rem) {
+/* применяет правила при выполнении определенного условия */
+@media (min-width: 38rem) { 
     .shell {
         width: calc(100% - 3.5rem);
     }
@@ -474,7 +475,7 @@ fieldset {
     .type-grid,
     .catalog-grid,
     .profile-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-columns: repeat(2, minmax(0, 1fr)); /* повторяет описание колонки n раз */
     }
 
     .order-layout {
