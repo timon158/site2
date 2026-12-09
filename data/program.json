@@ -6,20 +6,20 @@
   },
   "student": {
     "fullName": "Хребтов Тимофей Алексеевич",
-    "photo": "../images/student.jpg",
+    "photo": "images/student.jpg",
     "email": "tialkhrebtov@edu.hse.ru",
     "work1Url": "https://github.com/timon158/site",
     "work2Url": "index.html"
   },
   "director": {
     "fullName": "Гайдуков Роман Константинович",
-    "photo": "../images/director.jpg",
+    "photo": "images/director.jpg",
     "email": null,
     "profileUrl": "https://www.hse.ru/staff/rgaydukov/"
   },
   "manager": {
     "fullName": "Голованова Анна Валерьевна",
-    "photo": "../images/manager.jpg",
+    "photo": "images/manager.jpeg",
     "email": null,
     "profileUrl": "https://www.hse.ru/org/persons/1103543998"
   }
